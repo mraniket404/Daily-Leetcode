@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/mraniket404/Daily-Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/mraniket404/Daily-Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1480-running-sum-of-1d-array](https://github.com/mraniket404/Daily-Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1920-build-array-from-permutation](https://github.com/mraniket404/Daily-Leetcode/tree/master/1920-build-array-from-permutation) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/mraniket404/Daily-Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/mraniket404/Daily-Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [3934-smallest-unique-subarray](https://github.com/mraniket404/Daily-Leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Binary Search
@@ -65,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/mraniket404/Daily-Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/mraniket404/Daily-Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
 |  |
@@ -94,4 +97,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/mraniket404/Daily-Leetcode/tree/master/1201-ugly-number-iii) |
+## String
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/mraniket404/Daily-Leetcode/tree/master/1202-smallest-string-with-swaps) |
+## Depth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/mraniket404/Daily-Leetcode/tree/master/1202-smallest-string-with-swaps) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/mraniket404/Daily-Leetcode/tree/master/1202-smallest-string-with-swaps) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/mraniket404/Daily-Leetcode/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
